@@ -7,7 +7,7 @@ I enjoy building things, figuring out how systems work, and occasionally spendin
 ### 🧑‍💻 A little about me
 
 - I work mostly with **NestJS, PostgreSQL, Angular, and TypeScript**.
-- I enjoy backend development, software architecture, and figuring out how to build things properly.
+- I like understanding what's happening behind the scenes, how systems fit together, and how to make them work well.
 - I have a soft spot for UI/UX and enjoy designing interfaces in Figma.
 - Currently exploring **game development with Unreal Engine 5**. A long-time interest I'm finally getting around to pursuing.
 
