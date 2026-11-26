@@ -1,4 +1,4 @@
-# Hey, I'm Ahmed   
+# Hey, I'm Ahmed 👋🏻  
 
 Software engineer by day, probably thinking about video games by night.
 
