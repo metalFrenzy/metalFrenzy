@@ -1,4 +1,4 @@
-# Hey, I'm Ahmed
+# Hey, I'm Ahmed 
 
 Software engineer by day, probably thinking about video games by night.
 
@@ -17,7 +17,7 @@ I enjoy building things, figuring out how systems work, and occasionally spendin
 - TV shows, good storytelling, and fictional universes worth getting lost in.
 - Always interested in learning something new, even if I have too many interests already.
 
-### ⚔️ My current loadout
+### ⚔️ My current stack
 
 - **Backend:** NestJS, PostgreSQL, TypeScript
 - **Frontend:** Angular, React, Next.js
