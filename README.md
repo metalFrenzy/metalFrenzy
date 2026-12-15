@@ -1,34 +1,11 @@
-# Hey, I'm Ahme 👋🏻
+# Ahmed
 
-Software engineer by day, probably thinking about video games by night.
+I'm a software engineer. I mostly build backends and web apps with NestJS, PostgreSQL, and Angular.
 
-I enjoy building things, figuring out how systems work, and occasionally spending way too much time on details nobody will notice.
+I like the design side too, so I spend more time in Figma than most backend people do. Right now I'm learning Unreal Engine 5. I've wanted to make games for a long time and finally started.
 
-### 🧑‍💻 A little about me
+When I'm not coding, I'm usually playing RPGs or watching a show with a good world behind it. I'm especially into combat systems and fantasy settings.
 
-- I work mostly with **NestJS, PostgreSQL, Angular, and TypeScript**.
-- I have a soft spot for UI/UX and enjoy designing interfaces in Figma.
-- Currently exploring **game development with Unreal Engine 5**. A long-time interest I'm finally getting around to pursuing.
-
-### 🎮 Outside the code
-
-- Video games, especially RPGs and fantasy worlds.
-- Game development, combat systems, and immersive world-building.
-- TV shows, good storytelling, and fictional universes worth getting lost in.
-- Always interested in learning something new, even if I have too many interests already.
-
-### ⚔️ My current stack
-
-- **Backend:** NestJS, PostgreSQL, TypeScript
-- **Frontend:** Angular, React, Next.js
-- **Mobile:** Flutter
-- **Design:** Figma
-- **Currently exploring:** Unreal Engine 5
-
-### 🌐 Find me elsewhere
+**Stack:** TypeScript, NestJS, PostgreSQL, Angular, React, Next.js, Flutter, Figma
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-emad-ae77/) · [Email](mailto:ahmed.0881100@gmail.com)
-
----
-
-*Still figuring things out, building stuff, and probably starting another game before finishing the last one.*
