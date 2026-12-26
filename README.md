@@ -1,4 +1,4 @@
-# Ahmed 🫰🏻
+# Ahmed
 
 I'm a software engineer. I mostly build backends and web apps with NestJS, PostgreSQL, and Angular.
 
